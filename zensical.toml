@@ -35,6 +35,7 @@ nav = [
       { Limits = "limits.md" },
       { Development = "development.md" },
     ] },
+  { "Tools & Discounts" = "tools.md" },
 ]
 
 [project.validation]

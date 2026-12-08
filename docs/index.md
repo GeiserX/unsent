@@ -105,6 +105,10 @@ Drafts and sent logs are plain JSON under `~/.local/state/unsent/`, in a folder 
 - Something else: open an [issue](https://github.com/GeiserX/unsent/issues). A security problem goes through the [security policy](https://github.com/GeiserX/unsent/blob/main/SECURITY.md), never a public issue.
 - Running the tests and recording a fixture from a real agent: [Development](development.md).
 
+## Useful tools & discounts
+
+Looking for companion GeiserX tools, or a way to back the work? See [Tools & Discounts](tools.md).
+
 ## License
 
 unsent is released under the [GPL-3.0-or-later](https://github.com/GeiserX/unsent/blob/main/LICENSE) license.
