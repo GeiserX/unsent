@@ -1,5 +1,5 @@
 ---
-title: "Search, copy, and export sent AI agent messages as JSON"
+title: "Browse, copy, and export sent AI agent messages as JSON"
 description: "List and copy past sent prompts with unsent log, export conversation logs as JSON, delete entries with unsent forget, or disable logging with UNSENT_ON_SEND."
 ---
 

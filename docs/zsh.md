@@ -1,6 +1,6 @@
 ---
 title: "Save and restore half-typed zsh command lines after crashes"
-description: "Recover unfinished zsh commands lost to a closed terminal or Ctrl+C using unsent setup zsh, while skipping passwords, vared, and ignored history lines."
+description: "Recover unfinished zsh commands lost to a closed terminal or Ctrl+C with unsent setup zsh. Password prompts, vared and ignored history lines are skipped."
 ---
 
 # Your half-typed zsh command line
