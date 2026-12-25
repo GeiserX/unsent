@@ -1,3 +1,8 @@
+---
+title: "Save and restore half-typed zsh command lines after crashes"
+description: "Recover unfinished zsh commands lost to a closed terminal or Ctrl+C using unsent setup zsh, while skipping passwords, vared, and ignored history lines."
+---
+
 # Your half-typed zsh command line
 
 A long command typed at the zsh prompt and not yet run is lost the same way: the window closes, or Ctrl+C clears it. `unsent setup zsh` also saves that line as you type it, with a few zsh builtins in the same block, so no process starts with the shell and nothing wraps it.

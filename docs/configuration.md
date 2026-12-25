@@ -1,3 +1,8 @@
+---
+title: "Environment variables, agent config paths, and rc setup"
+description: "Reference for UNSENT_OFF, UNSENT_NOTICE, UNSENT_AGENT, UNSENT_ON_SEND, UNSENT_HOME, CLAUDE_CONFIG_DIR, CODEX_HOME, and the shell rc block setup writes."
+---
+
 # Configuration
 
 `unsent` has no config file. It reads a few environment variables, and `unsent setup` writes one marked block to your shell's rc file. `unsent status` prints what the current shell has: whether saving is on, and for each agent whether a sent message is logged and which variable decided it.

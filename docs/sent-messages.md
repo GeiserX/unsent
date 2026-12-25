@@ -1,3 +1,8 @@
+---
+title: "Search, copy, and export sent AI agent messages as JSON"
+description: "List and copy past sent prompts with unsent log, export conversation logs as JSON, delete entries with unsent forget, or disable logging with UNSENT_ON_SEND."
+---
+
 # Sent messages
 
 Every message you send goes to that session's sent log, in order, with its time and with pastes expanded. For Claude Code, Codex and agy the log belongs to the conversation (pi's is one per run): resume it (`claude --resume`, `claude -c`, the resume picker or `/resume`; `codex resume <id>`, `codex resume --last` or its picker; `agy -c` or `agy --conversation <id>`) and new messages join the same log, after a line saying when it was resumed. `unsent log <id>` also takes the agent's own id for the conversation: Claude Code's session id, Codex's thread id, or agy's conversation id. An agy conversation is created by its own first message, so that message is in the log of the run that sent it and the conversation's log starts with the second. After you start a new session, the old one's messages are one command away:

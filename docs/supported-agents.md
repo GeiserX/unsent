@@ -1,3 +1,8 @@
+---
+title: "Supported terminal AI agents and verified versions"
+description: "Check support status, verified versions, and CI replay evidence for Claude Code, Codex CLI, pi, and agy, plus how unsent handles unsupported agents."
+---
+
 # Supported agents
 
 | Agent | Status | Last rig run | Evidence |

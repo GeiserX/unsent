@@ -1,3 +1,8 @@
+---
+title: "How PTY screen reading, atomic saves, and put-back work"
+description: "Learn how unsent reads agent input boxes through a pseudo-terminal, writes drafts atomically with fsync, expands pastes, and restores drafts on resume."
+---
+
 # How it works
 
 ## Why unsent exists

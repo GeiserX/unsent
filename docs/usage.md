@@ -1,3 +1,8 @@
+---
+title: "Restore drafts, use JSON output, and set up Claude hooks"
+description: "Wrap agents with unsent, list and restore drafts, read JSON output, install Claude Code hooks, and check key and paste differences for Codex, agy, and pi."
+---
+
 # Using unsent
 
 Start your agent through it:

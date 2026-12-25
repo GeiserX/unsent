@@ -1,3 +1,8 @@
+---
+title: "Known limits: truncation, scrolling, tabs, and platforms"
+description: "Understand edge cases for macOS and Linux PTY wrapping: truncated drafts, tall-box edits, tabs, image placeholders, and Codex, pi, and agy quirks."
+---
+
 # Limits
 
 - It only saves agents started through `unsent`. It can't see the Claude Desktop app or the VS Code extension's chat panel, which don't run in a terminal.
