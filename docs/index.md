@@ -1,5 +1,5 @@
 ---
-title: "AutoRecover for AI coding agent prompts in your terminal"
+title: "Recover unsent Claude Code and Codex prompts after a crash"
 description: "Save unsent prompts typed in Claude Code, Codex, pi, agy, and zsh to disk, and restore them automatically or via clipboard after a crash or reboot."
 hide:
   - navigation
