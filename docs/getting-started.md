@@ -1,3 +1,8 @@
+---
+title: "Install unsent with Homebrew or Go and set up shell wrappers"
+description: "Install unsent on macOS or Linux with Homebrew, Go, or a release binary, run unsent setup for zsh or bash, and verify protection with unsent status."
+---
+
 # Getting started
 
 With Homebrew on macOS or Linux:

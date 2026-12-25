@@ -1,3 +1,8 @@
+---
+title: "Companion self-hosted tools and ways to support unsent"
+description: "Explore companion GeiserX projects including CashPilot and curated referrals, or support unsent via GitHub stars, GitHub Sponsors, and Buy Me a Coffee."
+---
+
 # Useful tools & discounts
 
 unsent is a local tool: it makes no network connections and needs no paid service. If you also run a homelab or self-host other tools, these may be useful.

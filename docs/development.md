@@ -1,3 +1,8 @@
+---
+title: "Run Go race tests and capture real agent test fixtures"
+description: "Run unsent's Go test suite with -race using the fake agent and replayed captures, and record a new agent fixture with the unsent capture command."
+---
+
 # Development
 
 ```sh

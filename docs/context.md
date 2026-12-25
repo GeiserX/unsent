@@ -1,3 +1,8 @@
+---
+title: "Add Claude Code transcript context and glosses to sent logs"
+description: "Attach the agent's preceding question and reply flags to Claude Code sent logs using unsent context, unsent import claude, the Stop hook, and the skill."
+---
+
 # Context
 
 A message in the [sent log](sent-messages.md) says what you sent. Context says what it was sent in reply to. "Yes, the second one" means nothing a week later; next to the question it answered, it is a decision you can read back.
