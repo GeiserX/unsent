@@ -11,6 +11,7 @@ Start your agent through it:
 unsent claude
 unsent codex
 unsent pi
+unsent agy
 ```
 
 Everything else stays the same. Same terminal, same keys, same arguments, so `unsent claude --resume` and `unsent codex resume --last` work too. To stop typing `unsent`, run setup once:
